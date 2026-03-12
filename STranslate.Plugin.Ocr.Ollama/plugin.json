@@ -1,0 +1,10 @@
+﻿{
+  "PluginID": "7aead440300547cd81c47aee3db504d5",
+  "Name": "Ollama OCR",
+  "Description": "Official Ollama OCR plugin for STranslate",
+  "Author": "zggsong",
+  "Version": "1.0.0",
+  "Website": "https://github.com/STranslate/STranslate.Plugin.Ocr.Ollama",
+  "ExecuteFileName": "STranslate.Plugin.Ocr.Ollama.dll",
+  "IconPath": "icon.png"
+}
