@@ -3,7 +3,7 @@
   "Name": "Ollama OCR",
   "Description": "Official Ollama OCR plugin for STranslate",
   "Author": "zggsong",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Website": "https://github.com/STranslate/STranslate.Plugin.Ocr.Ollama",
   "ExecuteFileName": "STranslate.Plugin.Ocr.Ollama.dll",
   "IconPath": "icon.png"
